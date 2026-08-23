@@ -16,7 +16,7 @@ jobs:
 
       - name: mobileify
         run: |
-          echo "* { touch-action: manipulation; }" | cat - src/css/_main.scss > temp && mv temp src/css/_main.scss
+          echo "* { touch-action: pan-x pan-y pinch-zoom; }" | cat - src/css/_main.scss > temp && mv temp src/css/_main.scss
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add . && git commit -am "mobile"
