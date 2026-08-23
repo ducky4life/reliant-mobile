@@ -7,7 +7,7 @@ no double tap to zoom
 changes: added to [css file](https://github.com/libcord-tech/reliant/blob/main/src/css/_main.scss)
 ```css
   * {
-      touch-action: manipulation;
+      touch-action: pan-x pan-y pinch-zoom;
   }
 ```
 
